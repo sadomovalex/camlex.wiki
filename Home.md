@@ -4,7 +4,7 @@
 
 **I. Camlex architecture and public interface**
 Generally Camlex – is translator from lambda expression into CAML:
-![](Documentation_architecture.jpg)
+![](https://github.com/sadomovalex/camlex/blob/master/docs/Documentation_architecture.jpg)
 It receives expression like
 ```csharp
 x => (int)x["ID"] == 1
