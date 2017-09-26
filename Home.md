@@ -1,5 +1,3 @@
-Pages with future improvements - [Future improvements](https://github.com/sadomovalex/camlex/blob/master/docs/Future%20improvements.md)
-
 **Additional Resources**
 * Camlex Online [http://camlex-online.org](http://camlex-online.org)
 * Blog [http://sadomovalex.blogspot.com](http://sadomovalex.blogspot.com/search/label/Camlex.NET)
