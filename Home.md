@@ -64,7 +64,7 @@ The list of operations available in CAML query can be found on [http://msdn.micr
 | CAML | C# | Example |
 -------|----|----------
 | And | && | ```Camlex.Query().Where(x => (string) x["Status"] == "Completed" && (int) x["ID"] == 1)``` |
-| Or | \|\|  | ```Camlex.Query().Where(x => (string)x["Status"] != "Completed" || x["Status"] == null)``` |
+| Or | \|\|  | ```Camlex.Query().Where(x => (string)x["Status"] != "Completed" \|\| x["Status"] == null)``` |
 | BeginsWith | String StartsWith() | ```Camlex.Query().Where(x => ((string)x["Title"]).StartsWith("Camlex"))``` |
 | Contains | String.Contains() | ```Camlex.Query().Where(x => ((string)x["Title "]).Contains("Camlex"))``` |
 | Eq | == | ```Camlex.Query().Where(x => (string)x["Title"] == "Camlex")``` |
