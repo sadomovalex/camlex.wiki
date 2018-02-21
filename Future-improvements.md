@@ -10,7 +10,7 @@ The following are the features which are to be implemented in the next version o
 * Use strongly typed classes in queries: [http://camlex.codeplex.com/discussions/438324#post1022401](http://camlex.codeplex.com/discussions/438324#post1022401)
 * Possibility to specify LookupId for In operator (see comments for http://sadomovalex.wordpress.com/2013/09/01/support-in-operation-%D0%B2-camlex-35/. Before to implement, check that such CAML will work)
 * Possibility to specify Override attribute for OrderBy: https://camlex.codeplex.com/workitem/14012
-~~* Reverse engineering from pure CAML queries to C#-based Camlex queries~~ -done
+* ~~Reverse engineering from pure CAML queries to C#-based Camlex queries~~ -done
 ~~* Camlex.Net for Client OM - http://camlex.codeplex.com/workitem/13989~~ -done
 Type="DateTime"><Today /></Value> (http://camlex.codeplex.com/discussions/270483)
 ~~* Support for UserID in queries by user - see http://camlex.codeplex.com/discussions/264821~~ - done
