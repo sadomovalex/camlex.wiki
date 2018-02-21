@@ -42,6 +42,9 @@ Also notice that it has ToCaml() method which returns valid xml in array of XEle
 
 **II. Lambda expressions syntax**
 Internally Camlex uses expression trees in order to parse lambda expressions and translate it to CAML. There are 2 types of syntaxes allowed in Camlex (here and below “x” – is a parameter for lambda expression with SPListItem data type defined in Microsoft.Sharepoint.dll):
+
+![](https://github.com/sadomovalex/camlex/blob/master/docs/Documentation_mapping.jpg)
+
 # Native syntax:
 ```csharp
 x => (int)x["ID"] == 1
