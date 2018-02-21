@@ -5,7 +5,7 @@
 **I. Camlex architecture and public interface**
 Generally Camlex – is translator from lambda expression into CAML:
 
-![](https://github.com/sadomovalex/camlex/blob/master/docs/Documentation_architecture.jpg)
+![](https://github.com/sadomovalex/camlex/wiki/images/Documentation_architecture.jpg)
 
 It receives expression like
 ```csharp
@@ -43,7 +43,7 @@ Also notice that it has ToCaml() method which returns valid xml in array of XEle
 **II. Lambda expressions syntax**
 Internally Camlex uses expression trees in order to parse lambda expressions and translate it to CAML. There are 2 types of syntaxes allowed in Camlex (here and below “x” – is a parameter for lambda expression with SPListItem data type defined in Microsoft.Sharepoint.dll):
 
-![](https://github.com/sadomovalex/camlex/blob/master/docs/Documentation_mapping.jpg)
+![](https://github.com/sadomovalex/camlex/wiki/images/Documentation_mapping.jpg)
 
 # Native syntax:
 ```csharp
