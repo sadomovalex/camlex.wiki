@@ -4,12 +4,12 @@ The following are the features which are to be implemented in the next version o
 * Support for special forms for DATETIME values: <Value Type="DateTime">{"[Today + 7](Today-+-7)"}</Value> and <Value 
 * Support for NULLABLE attribute of CAML language - [http://msdn.microsoft.com/en-us/library/microsoft.sharepoint.spsitedataquery.viewfields.aspx](http://msdn.microsoft.com/en-us/library/microsoft.sharepoint.spsitedataquery.viewfields.aspx)
 * Support for Taxonomy fields (only for SharePoint 2010) - [http://msdn.microsoft.com/en-us/library/ff625182.aspx](http://msdn.microsoft.com/en-us/library/ff625182.aspx), e.g. for TaxonomyFieldTypeMulti - [https://camlex.codeplex.com/workitem/13998](https://camlex.codeplex.com/workitem/13998)
-* Support for float, double and decimal native data types
 * Support more features available in CAML (e.g. <ProjectProperty> element inside <Value> tag)
 * Compiled queries for better performance - see http://camlex.codeplex.com/discussions/330815
 * Use strongly typed classes in queries: [http://camlex.codeplex.com/discussions/438324#post1022401](http://camlex.codeplex.com/discussions/438324#post1022401)
 * Possibility to specify LookupId for In operator (see comments for http://sadomovalex.wordpress.com/2013/09/01/support-in-operation-%D0%B2-camlex-35/. Before to implement, check that such CAML will work)
 * Possibility to specify Override attribute for OrderBy: https://camlex.codeplex.com/workitem/14012
+* ~~Support for float and decimal native data types~~ -done
 * ~~Reverse engineering from pure CAML queries to C#-based Camlex queries~~ -done
 * ~~Camlex.Net for Client OM - http://camlex.codeplex.com/workitem/13989~~ -done
 Type="DateTime"><Today /></Value> (http://camlex.codeplex.com/discussions/270483)
