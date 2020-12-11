@@ -1,4 +1,5 @@
 The following are the features which are to be implemented in the next version of Camlex.NET project:
+* Build nuget package for .Net Core: https://github.com/sadomovalex/camlex/issues/100
 * Add aggregate options: https://github.com/sadomovalex/camlex/issues/1
 * Support for MEMBERSHIP nodes of CAML language
 * Support for special forms for DATETIME values: <Value Type="DateTime">{"[Today + 7](Today-+-7)"}</Value> and <Value 
