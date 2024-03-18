@@ -1,5 +1,5 @@
 **Additional Resources**
-* Camlex Online [http://camlex-online.org](http://camlex-online.org)
+* Camlex Online [http://camlex.ru.net](http://camlex.ru.net)
 * Blog [http://sadomovalex.blogspot.com](http://sadomovalex.blogspot.com/search/label/Camlex.NET)
 
 **I. Camlex architecture and public interface**
