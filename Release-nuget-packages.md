@@ -29,7 +29,9 @@ camlex.client_x.x.x.x_online
 There will be 12 copied assemblies in total.
 
 2. Create nuspec file (for server OM. Not needed for client OM):
+```
 nuget spec Camlex.NET.dll
+```
 
 3. Copy content of nuspec from previous version and paste it to generated nuspec file for new version (for client version copy nuspec from previous package version for appropriate SP version: camlex.client_x.x.x.x_15, camlex.client_x.x.x.x_16, camlex.client_x.x.x.x_19, camlex.client_x.x.x.x_online)
 
@@ -38,7 +40,16 @@ nuget spec Camlex.NET.dll
 5. Create lib/net452 (depending on currently used .Net Framework version) subfolder in current folder and move Camlex.NET.dll assembly there
 
 6. Create nupkg file:
+```
 nuget pack Camlex.NET.dll.nuspec
+```
 
 7. Publish package:
+```
 nuget push Camlex.NET.dll.x.x.x.nupkg -Source https://api.nuget.org/v3/index.json
+```
+
+If API key got expired - create new API key in nuget and then save it:
+```
+nuget setapikey <api_key> -Source https://api.nuget.org/v3/index.json
+```
