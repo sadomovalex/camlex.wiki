@@ -9,7 +9,7 @@ nuget spec Camlex.NET.dll
 
 4. Edit version, release notes and copyright year. For client version also edit id (it should be unique for each targeted version: Camlex.Client.dll, Camlex.Client.2013, Camlex.Client.2016, Camlex.Client.2019)
 
-5. Create lib/net452 subfolder in current folder and move Camlex.NET.dll assembly there
+5. Create lib/net452 (depending on currently used .Net Framework version) subfolder in current folder and move Camlex.NET.dll assembly there
 
 6. Create nupkg file:
 nuget pack Camlex.NET.dll.nuspec
